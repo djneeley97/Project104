@@ -54,7 +54,7 @@ struct SpecialistView: View {
                         .padding()
                         
                         ScrollView(.horizontal, showsIndicators: false) {
-                            HStack (spacing: 30){
+                            HStack (spacing: 20){
                                 CategoryCardView(icon: "hand.raised", title: "Nails")
                                 
                                 CategoryCardView(icon: "eye", title: "Lashes")
@@ -76,7 +76,9 @@ struct SpecialistView: View {
                                 .fontWeight(.bold)
                                 .padding()
                             ScrollView{
-                                VStack(spacing: 30){
+                                VStack(spacing: 0){
+                                    SpecialistCardView()
+                                    SpecialistCardView()
                                     SpecialistCardView()
                                     SpecialistCardView()
                                     SpecialistCardView()

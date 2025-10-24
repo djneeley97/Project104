@@ -57,7 +57,7 @@ struct SpecialistCardView: View {
         .padding()
         .background(Color.surface)
         .cornerRadius(12)
-        .shadow(color: Color.black.opacity(0.05), radius: 5, x:0, y:2)
+        .shadow(color: Color.black.opacity(0.05), radius: 9, x:5, y:5)
         .padding()
     }
 }
